@@ -1,0 +1,9 @@
+<h1>Welcome, Nhu Quy Nguyen!</h1>
+<img src="https://www.cs.mum.edu/mum/wp-content/uploads/2016/12/eGraduation-2016-46-950x400.jpg" alt="Nhu Quy Nguyen's photo"/>
+<p>Each day of this week</p>
+<ul>
+<li>Monday</li>
+<li>Monday</li>
+<li>Monday</li>
+<li>Monday</li>
+</ul>
